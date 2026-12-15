@@ -1,18 +1,17 @@
-import avatar from '../assets/images/avatar.jpg';
-import hero from '../assets/images/hero.jpg';
+
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
     website: '',
     avatar: {
-        src: avatar,
-        alt: 'Ethan Donovan'
+        src: '../assets/images/avatar.jpg',
+        alt: ''
     },
     title: 'Vilchis López Victor Manuel',
     subtitle: 'Blog Personal👨‍💻',
     description: '',
     image: {
-        src: '',
+        src: '../assets/images/avatar.jpg',
         alt: ''
     },
     headerNavLinks: [
@@ -43,7 +42,7 @@ const siteConfig: SiteConfig = {
         title: '¡Desarrollador enfocado en Frontend y base de datos!',
         text: "Egresado de Matemáticas Aplicadas y Computación (FES Acatlán, UNAM). Construyo sistemas backend en Python/Django, con bases sólidas en bases de datos relacionales, Docker y control de versiones — llevando tres proyectos web de idea a producción.",
         image: {
-            src: hero,
+            src: "",
             alt: ''
         },
         actions: [
